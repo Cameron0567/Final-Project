@@ -23,6 +23,10 @@ class Shimeji:
                 tk.PhotoImage(file= 'shark_idle_left.gif', format=f'gif -index {i}')
                 for i in range(4)
             ],
+            'idle_2' : [
+                tk.PhotoImage(file= 'shark_idle_right.gif', format=f'gif -index {i}')
+                for i in range(4)
+            ],
             'walk_right' : [
                 tk.PhotoImage(file= 'shark_walk_right.gif', format=f'gif -index {i}')
                 for i in range(4)
@@ -64,7 +68,7 @@ class Shimeji:
             self.x = screen_width - 100
             self.state = 'walk_left'
         if self.frame_index == 0 and random.random() < 0.3:
-            self.state = random.choice(['idle','walk_right','walk_left'])
+            self.state = random.choice(['idle','idle_2','walk_right','walk_left'])
 
         self.window.geometry(f'100x100+{self.x}+{self.y}')
         self.window.after(100, self.update)
