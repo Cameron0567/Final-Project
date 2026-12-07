@@ -20,7 +20,11 @@ class Shimeji:
 
         self.animations = {
             'idle' : [
-                tk.PhotoImage(file=)
+                tk.PhotoImage(file= 'shark_idle_left.gif', format=f'gif -index{i}')
+                for i in range(4)
+            ],
+            'walk_right' : [
+                tk.PhotoImage
             ]
         }
 
