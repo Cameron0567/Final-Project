@@ -56,4 +56,12 @@ class Shimeji:
             self.x -= 5
         elif self.state == 'walk_left':
             self.x -= 5
+        screen_width = self.window.winfo_screenwidth()
+        if self.x < 0:
+            self.x = 0
+            self.state = 'walk_right'
+        elif self.x > screen_width - 100:
+            self.x = screen_width - 100
+            self.state = 'walk_left'
+        
 
