@@ -20,19 +20,19 @@ class Shimeji:
 
         self.animations = {
             'idle' : [
-                tk.PhotoImage(file= 'shark_idle_left.gif', format=f'gif -index{i}')
+                tk.PhotoImage(file= 'shark_idle_left.gif', format=f'gif -index {i}')
                 for i in range(4)
             ],
             'walk_right' : [
-                tk.PhotoImage(file= 'shark_walk_right.gif', format=f'gif -index{i}')
+                tk.PhotoImage(file= 'shark_walk_right.gif', format=f'gif -index {i}')
                 for i in range(4)
             ],
             'walk_left' : [
-                tk.PhotoImage(file= 'shark_walk_left.gif', format= f'gif -index{i}')
+                tk.PhotoImage(file= 'shark_walk_left.gif', format= f'gif -index {i}')
                 for i in range(4)
             ],
             'pickup' : [
-                tk.PhotoImage(file= 'shark_pickup.gif', format=f'gif -index{i}')
+                tk.PhotoImage(file= 'shark_pickup.gif', format=f'gif -index {i}')
                 for i in range(4)
             ],
         }
