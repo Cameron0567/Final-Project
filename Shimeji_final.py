@@ -11,3 +11,11 @@ class Shimeji:
         self.window.wm_attributes('-transparentcolor', 'green')
 
         self.label = tk.Label(self.window, bd=0, bg='green')
+        self.label.pack()
+
+        self.x = 500
+        self.y = self.window.winfo_screenheight() - 150
+        self.state = 'idol'
+        self.frame_index = 0
+
+
