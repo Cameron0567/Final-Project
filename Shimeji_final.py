@@ -18,4 +18,10 @@ class Shimeji:
         self.state = 'idol'
         self.frame_index = 0
 
+        self.animations = {
+            'idle' : [
+                tk.PhotoImage(file=)
+            ]
+        }
+
 
