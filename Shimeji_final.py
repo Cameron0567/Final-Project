@@ -15,7 +15,7 @@ class Shimeji:
 
         self.x = 500
         self.y = self.window.winfo_screenheight() - 150
-        self.state = 'idol'
+        self.state = 'idle'
         self.frame_index = 0
 
         self.animations = {
@@ -63,5 +63,12 @@ class Shimeji:
         elif self.x > screen_width - 100:
             self.x = screen_width - 100
             self.state = 'walk_left'
-        
+        if self.frame_index == 0 and random.random() < 0.3:
+            self.state = random.choice(['idle','walk_right','walk_left'])
+
+        self.window.geometry(f'100x100+{self.x}+{self.y}')
+        self.window.after(100, self.update)
+
+if __name__ == '__main__':
+    Shimeji()
 
