@@ -34,7 +34,11 @@ class Shimeji:
             'pickup' : [
                 tk.PhotoImage(file= 'shark_pickup.gif', format=f'gif -index{i}')
                 for i in range(4)
-            ]
+            ],
         }
 
+        self.label.bind('<B1-Motion>', self.drag)
+        self.label.bind('<Button-3>', lambda e: self.window.destroy())
+        self.update()
+        self.window.mainloop()
 
