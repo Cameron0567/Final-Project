@@ -53,7 +53,7 @@ class Shimeji:
         self.label.configure(image=frames[self.frame_index])
 
         if self.state == 'walk_right':
-            self.x -= 5
+            self.x += 5
         elif self.state == 'walk_left':
             self.x -= 5
         screen_width = self.window.winfo_screenwidth()
