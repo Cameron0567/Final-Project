@@ -30,6 +30,10 @@ class Shimeji:
             'walk_left' : [
                 tk.PhotoImage(file= 'shark_walk_left.gif', format= f'gif -index{i}')
                 for i in range(4)
+            ],
+            'pickup' : [
+                tk.PhotoImage(file= 'shark_pickup.gif', format=f'gif -index{i}')
+                for i in range(4)
             ]
         }
 
