@@ -42,3 +42,18 @@ class Shimeji:
         self.update()
         self.window.mainloop()
 
+    def drag(self, event):
+        self.x = event.x_root - 50
+        self.y = event.y_root - 50
+        self.state = 'idle'
+
+    def update(self):
+        frames = self.animations[self.state]
+        self.frame_index = (self.frame_index + 1) % len(frames)
+        self.label.configure(image=frames[self.frame_index])
+
+        if self.state == 'walk_right':
+            self.x -= 5
+        elif self.state == 'walk_left':
+            self.x -= 5
+
