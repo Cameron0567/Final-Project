@@ -119,7 +119,7 @@ class Shimeji:
             self.frame_index = 0
             self.state = 'idle'
 
-    def click(self, event):
+    def click(self,event):
         self.frame_index = 0
         self.state = (
             'cheer_left'
