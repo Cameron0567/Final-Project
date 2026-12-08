@@ -43,15 +43,26 @@ class Shimeji:
 
         self.label.bind('<B1-Motion>', self.drag)
         self.label.bind('<Button-3>', lambda e: self.window.destroy())
-        self.label.bind('<ButtonPress-1>', self.on_pickup)
-        self.label.bind('<ButtonRelease-1>', self.on_drop)
+        self.label.bind('<ButtonPress-1>', self.pickup)
+        self.label.bind('<ButtonRelease-1>', self.drop)
         self.update()
         self.window.mainloop()
+
+    def pickup(self, event):
+        self.is_dragging = True
+        self.frame_index = 0
+        self.x = event.x_root
+        self.y = event.y_root
+        self.state = 'pickup'
 
     def drag(self, event):
         self.x = event.x_root - 50
         self.y = event.y_root - 50
-        self.state = 'idle'
+        self.state = 'pickup'
+
+    def drop(self, event):
+        self.is_dragging = False
+        self.frame_index = 0
 
     def update(self):
         frames = self.animations[self.state]
