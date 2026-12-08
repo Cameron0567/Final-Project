@@ -43,6 +43,8 @@ class Shimeji:
 
         self.label.bind('<B1-Motion>', self.drag)
         self.label.bind('<Button-3>', lambda e: self.window.destroy())
+        self.label.bind('<ButtonPress-1>', self.on_pickup)
+        self.label.bind('<ButtonRelease-1>', self.on_drop)
         self.update()
         self.window.mainloop()
 
